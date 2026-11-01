@@ -392,7 +392,7 @@
         <!-- 補完機能 (AUTOCOMPLETE) -->
         <div class="section-title">補完機能 (AUTOCOMPLETE)</div>
         <div style="display: flex; gap: 5px; margin-bottom: 20px;">
-            <button id="btn-autocomplete-toggle" class="btn-ctrl" onclick="toggleAutocomplete()">補完: ON</button>
+            <button id="btn-autocomplete-toggle" class="btn-ctrl" onclick="toggleAutocomplete()">補完: OFF</button>
             <button class="btn-ctrl" style="background:var(--delete-accent);" onclick="resetAutocompleteDict(this)">履歴リセット</button>
         </div>
     </div>
@@ -897,7 +897,7 @@
     }
 
     // ★ 補完機能の状態・辞書
-    let autocompleteEnabled = true;
+    let autocompleteEnabled = false;
     let autocompleteDict = {}; 
     const savedDict = localStorage.getItem('ultimate_memo_dict_v1');
     if (savedDict) autocompleteDict = JSON.parse(savedDict);
